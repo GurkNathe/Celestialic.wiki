@@ -129,3 +129,8 @@
     Drops:
 
     - TBD
+
+<details>
+    <summary>Arapaima</summary>
+    <p>Test</p>
+</details>
