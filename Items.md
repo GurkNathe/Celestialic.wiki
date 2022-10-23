@@ -1,5 +1,4 @@
-### Heavenly Scale ![Heavenly Scale](./src/main/resources/assets/celestialic/textures/item/heavenly_scale.png)
-
+### Heavenly Scale ![Heavenly Scale](https://github.com/GurkNathe/Celestialic/blob/master/src/main/resources/assets/celestialic/textures/item/heavenly_scale.png)
     - Function: TBD
 
 ### Shimmering Scale
