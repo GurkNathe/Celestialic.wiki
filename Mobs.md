@@ -1,0 +1,97 @@
+### Koi
+
+    Passive mob: a fish mob that can be red, yellow, white, or black, with markings of the same colors.
+
+    Statistics:
+
+    - 6 HP
+
+    Spawn Location(s) :
+
+    - River biomes\*
+    - Colder River Biomes
+    - Lakes\*
+
+    Drops:
+
+    - raw koi
+    - cooked koi
+    - heavenly scale\* : 1:1000 chance of dropping
+
+### Aureate Koi
+
+    Neutral mob: a golden koi with blue markings on its face.
+
+    Statistics:
+
+    - 10 HP
+    - 3 AD
+
+    Spawn Location:
+
+    - Structure : golden pool\*
+    - Biome : Frozen Peaks
+
+    Drops:
+
+    - Shimmering Scales : used to craft shimmering armor
+
+### Yin and Yang Koi
+
+    Passive/Neutral mob: the Yin and the Yang Koi resemble the symbol for yin and yang.
+
+    Statistics:
+
+    - Yin :
+    - 14 HP
+    - Yang :
+    - 16 HP
+    - 4 AD
+
+    Spawn Location:
+
+    - Structure : Celestial Pool
+    - Biome : Grove (above a certain y-level)
+
+    Drops:
+
+    - TBD
+
+### Aero Koi
+
+    Hostile mob: a blue koi that flies, has light blue markings
+
+    Statistics:
+
+    - 6 HP
+    - 2 AD
+
+    Spawn Location:
+
+    - Mountain Peek biomes above a certain y-level
+
+    Drops:
+
+    - TBD (has to do with slow falling/being able to move more easily in the air)
+
+### Alizarin Koi\*
+
+    Hostile mob: a massive red koi that flies, it is a boss mob that is summoned above a certain y-level and fires projectiles at the player as well as trying to bash the player.
+
+    Statistics\*:
+
+    - 250 HP
+    - Attacks:
+    - Long Range:
+        - 4 AD
+    - Bash Attack:
+        - 10 AD
+
+    Spawn Location:
+
+    - Above a certain y-level while using the summoning method (TBD)
+
+    Drops:
+
+    - Heavenly Scales\*
+    - Other items (TBD)
