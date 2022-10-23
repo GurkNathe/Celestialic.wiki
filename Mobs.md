@@ -133,6 +133,7 @@
 <details>
     <summary>Arapaima</summary>
     <p>
+    
     Passive mob: a fish mob that can be (TBD) colors.
 
     Statistics: 
