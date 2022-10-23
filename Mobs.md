@@ -95,3 +95,20 @@
 
     - Heavenly Scales\*
     - Other items (TBD)
+
+### Arowana
+
+    Passive mob: a fish mob that can be (TBD) colors.
+
+    Statistics: 
+
+    - 4 HP
+
+    Spawn Location(s):
+
+    - Jungle rivers
+    - Swamps\*
+
+    Drops:
+
+    - TBD
