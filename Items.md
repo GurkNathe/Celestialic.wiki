@@ -21,7 +21,7 @@
     </summary>
 
     - Function: Makes Piglins neutral towards the player.
-    - Statistics: Armor level stronger than gold but less than diamond.\*
+    - Statistics: Armor level stronger than gold but less than diamond.*
 </details>
 
 <details open>
