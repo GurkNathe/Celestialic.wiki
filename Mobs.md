@@ -1,4 +1,7 @@
-### Koi
+<details open>
+    <summary>
+        <h3 style="display:inline-block"> Koi </h3>
+    </summary>
 
     Passive mob: a fish mob that can be red, yellow, white, or black, with markings of the same colors.
 
@@ -17,8 +20,12 @@
     - raw koi
     - cooked koi
     - heavenly scale\* : 1:1000 chance of dropping
+</details>
 
-### Aureate Koi
+<details>
+    <summary>
+        <h3 style="display:inline-block"> Aureate Koi </h3>
+    </summary>
 
     Neutral mob: a golden koi with blue markings on its face.
 
@@ -35,8 +42,12 @@
     Drops:
 
     - Shimmering Scales : used to craft shimmering armor
+</details>
 
-### Yin and Yang Koi
+<details>
+    <summary>
+        <h3 style="display:inline-block"> Yin and Yang Koi </h3>
+    </summary>
 
     Passive/Neutral mob: the Yin and the Yang Koi resemble the symbol for yin and yang.
 
@@ -56,8 +67,12 @@
     Drops:
 
     - TBD
+</details>
 
-### Aero Koi
+<details>
+    <summary>
+        <h3 style="display:inline-block"> Aero Koi </h3>
+    </summary>
 
     Hostile mob: a blue koi that flies, has light blue markings
 
@@ -73,8 +88,12 @@
     Drops:
 
     - TBD (has to do with slow falling/being able to move more easily in the air)
+</details>
 
-### Alizarin Koi\*
+<details>
+    <summary>
+        <h3 style="display:inline-block"> Alizarin Koi* </h3>
+    </summary>
 
     Hostile mob: a massive red koi that flies, it is a boss mob that is summoned above a certain y-level and fires projectiles at the player as well as trying to bash the player.
 
@@ -95,25 +114,12 @@
 
     - Heavenly Scales\*
     - Other items (TBD)
+</details>
 
-### Arowana
-
-    Passive mob: a fish mob that can be (TBD) colors.
-
-    Statistics: 
-
-    - 4 HP
-
-    Spawn Location(s):
-
-    - Jungle rivers
-    - Swamps\*
-
-    Drops:
-
-    - TBD
-
-### Arapaima
+<details>
+    <summary>
+        <h3 style="display:inline-block"> Arowana </h3>
+    </summary>
 
     Passive mob: a fish mob that can be (TBD) colors.
 
@@ -129,6 +135,7 @@
     Drops:
 
     - TBD
+</details>
 
 <details>
     <summary>
@@ -149,5 +156,4 @@
     Drops:
 
     - TBD
-
 </details>
