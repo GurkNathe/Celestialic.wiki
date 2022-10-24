@@ -3,7 +3,7 @@
         <h3 style="display:inline-block"> Koi </h3>
     </summary>
 
-    Passive mob: a fish mob that can be red, yellow, white, or black, with markings of the same colors.
+    Passive mob: a fish mob that can be red, yellow, white, or black, with markings of the same colors. There are currently 8 variants implemented, planning on adding more/finding a way to use templates and randomly generate them.
 
     Statistics:
 
@@ -11,9 +11,9 @@
 
     Spawn Location(s) :
 
-    - River biomes*
-    - Colder River Biomes
+    - River biomes
     - Lakes*
+    - Swamps
 
     Drops:
 
