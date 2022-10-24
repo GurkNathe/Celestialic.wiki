@@ -7,7 +7,7 @@
 
     Statistics:
 
-        - 6 HP
+        <ul> 6 HP </ul>
 
     Spawn Location(s) :
 
