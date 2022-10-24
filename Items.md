@@ -1,6 +1,8 @@
 <details open>
     <summary>
-        <h3 style="display:inline-block"> Heavenly Scale <a href="https://github.com/GurkNathe/Celestialic/blob/master/src/main/resources/assets/celestialic/textures/item/heavenly_scale.png"></a></h3>
+        <h3 style="display:inline-block"> Heavenly Scale </h3>
+<a href="https://github.com/GurkNathe/Celestialic/blob/master/src/main/resources/assets/celestialic/textures/item/heavenly_scale.png"></a>
+<img title="a title" alt="Alt text" src="https://github.com/GurkNathe/Celestialic/blob/master/src/main/resources/assets/celestialic/textures/item/heavenly_scale.png">
     </summary>
 
     - Function: TBD
