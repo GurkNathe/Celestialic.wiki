@@ -7,19 +7,19 @@
 
     Statistics:
 
-        <ul> 6 HP </ul>
+    - 6 HP
 
     Spawn Location(s) :
 
-        - River biomes\*
-        - Colder River Biomes
-        - Lakes\*
+    - River biomes\*
+    - Colder River Biomes
+    - Lakes\*
 
     Drops:
 
-        - raw koi
-        - cooked koi
-        - heavenly scale\* : 1:1000 chance of dropping
+    - raw koi
+    - cooked koi
+    - heavenly scale\* : 1:1000 chance of dropping
 </details>
 
 <details open>
@@ -54,10 +54,11 @@
     Statistics:
 
     - Yin :
-    - 14 HP
+        - 14 HP
+
     - Yang :
-    - 16 HP
-    - 4 AD
+        - 16 HP
+        - 4 AD
 
     Spawn Location:
 
@@ -125,7 +126,7 @@
 
     Statistics: 
 
-    - 4 HP
+    - 6 HP
 
     Spawn Location(s):
 
@@ -142,11 +143,12 @@
         <h3 style="display:inline-block"> Arapaima </h3>
     </summary>
     
-    Passive mob: a fish mob that can be (TBD) colors.
+    Neutral mob: a fish mob that can be (TBD) colors.
 
     Statistics: 
 
-    - 4 HP
+    - 10 HP
+    - 4 AD
 
     Spawn Location(s):
 
