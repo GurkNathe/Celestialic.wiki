@@ -11,15 +11,15 @@
 
     Spawn Location(s) :
 
-    - River biomes\*
+    - River biomes*
     - Colder River Biomes
-    - Lakes\*
+    - Lakes*
 
     Drops:
 
     - raw koi
     - cooked koi
-    - heavenly scale\* : 1:1000 chance of dropping
+    - heavenly scale* : 1:1000 chance of dropping
 </details>
 
 <details open>
@@ -36,7 +36,7 @@
 
     Spawn Location:
 
-    - Structure : golden pool\*
+    - Structure : golden pool*
     - Biome : Frozen Peaks
 
     Drops:
@@ -98,7 +98,7 @@
 
     Hostile mob: a massive red koi that flies, it is a boss mob that is summoned above a certain y-level and fires projectiles at the player as well as trying to bash the player.
 
-    Statistics\*:
+    Statistics*:
 
     - 250 HP
     - Attacks:
@@ -113,7 +113,7 @@
 
     Drops:
 
-    - Heavenly Scales\*
+    - Heavenly Scales*
     - Other items (TBD)
 </details>
 
@@ -131,7 +131,7 @@
     Spawn Location(s):
 
     - Jungle rivers
-    - Swamps\*
+    - Swamps*
 
     Drops:
 
@@ -153,7 +153,7 @@
     Spawn Location(s):
 
     - Jungle rivers
-    - Swamps\*
+    - Swamps*
 
     Drops:
 
