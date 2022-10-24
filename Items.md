@@ -7,25 +7,48 @@
     - Function: TBD
 </details>
 
-### Shimmering Scale
+<details open>
+    <summary>
+        <h3 style="display:inline-block"> Shimmering Scale </h3>
+    </summary>
 
     - Function: used for crafting Shimmering Armor
+</details>
 
-### Shimmering Armor
+<details open>
+    <summary>
+        <h3 style="display:inline-block"> Shimmering Armor </h3>
+    </summary>
 
     - Function: Makes Piglins neutral towards the player.
     - Statistics: Armor level stronger than gold but less than diamond.\*
+</details>
 
-### Raw Koi ![Raw Koi](https://github.com/GurkNathe/Celestialic/blob/master/src/main/resources/assets/celestialic/textures/item/raw_koi.png)
+<details open>
+    <summary>
+        <h3 style="display:inline-block"> Raw Koi </h3>
+        <img title="a title" alt="Alt text" src="https://github.com/GurkNathe/Celestialic/blob/master/src/main/resources/assets/celestialic/textures/item/raw_koi.png">
+    </summary>
 
     - Function: food item dropped from koi.
     - Statistics: 2 hunger points, 0.2 saturation
+</details>
 
-### Cooked Koi ![Cooked Koi](https://github.com/GurkNathe/Celestialic/blob/master/src/main/resources/assets/celestialic/textures/item/cooked_koi.png)
+<details open>
+    <summary>
+        <h3 style="display:inline-block"> Cooked Koi </h3>
+        <img title="a title" alt="Alt text" src="https://github.com/GurkNathe/Celestialic/blob/master/src/main/resources/assets/celestialic/textures/item/cooked_koi.png">
+    </summary>
 
     - Function: cooked food item obtained from raw koi.
     - Statistics: 6 hunger points, 7.8 saturation
+</details>
 
-### Bucket of Koi ![Bucket of Koi](https://github.com/GurkNathe/Celestialic/blob/master/src/main/resources/assets/celestialic/textures/item/bucket_of_koi.png)
+<details open>
+    <summary>
+        <h3 style="display:inline-block"> Bucket of Koi </h3>
+        <img title="a title" alt="Alt text" src="https://github.com/GurkNathe/Celestialic/blob/master/src/main/resources/assets/celestialic/textures/item/bucket_of_koi.png">
+    </summary>
 
     - Function: picks up a koi
+</details>
