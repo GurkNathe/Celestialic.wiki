@@ -7,19 +7,19 @@
 
     Statistics:
 
-    - 6 HP
+        - 6 HP
 
     Spawn Location(s) :
 
-    - River biomes\*
-    - Colder River Biomes
-    - Lakes\*
+        - River biomes\*
+        - Colder River Biomes
+        - Lakes\*
 
     Drops:
 
-    - raw koi
-    - cooked koi
-    - heavenly scale\* : 1:1000 chance of dropping
+        - raw koi
+        - cooked koi
+        - heavenly scale\* : 1:1000 chance of dropping
 </details>
 
 <details open>
