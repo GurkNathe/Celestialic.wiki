@@ -1,4 +1,4 @@
-Welcome to the Celestialic wiki!
+# Welcome to the Celestialic wiki!
 
 This is a mod intending to add numerous fish mobs and bosses, among other things.
 
