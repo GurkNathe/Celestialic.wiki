@@ -22,7 +22,7 @@
     - heavenly scale\* : 1:1000 chance of dropping
 </details>
 
-<details>
+<details open>
     <summary>
         <h3 style="display:inline-block"> Aureate Koi </h3>
     </summary>
@@ -44,7 +44,7 @@
     - Shimmering Scales : used to craft shimmering armor
 </details>
 
-<details>
+<details open>
     <summary>
         <h3 style="display:inline-block"> Yin and Yang Koi </h3>
     </summary>
@@ -69,7 +69,7 @@
     - TBD
 </details>
 
-<details>
+<details open>
     <summary>
         <h3 style="display:inline-block"> Aero Koi </h3>
     </summary>
@@ -90,7 +90,7 @@
     - TBD (has to do with slow falling/being able to move more easily in the air)
 </details>
 
-<details>
+<details open>
     <summary>
         <h3 style="display:inline-block"> Alizarin Koi* </h3>
     </summary>
@@ -116,7 +116,7 @@
     - Other items (TBD)
 </details>
 
-<details>
+<details open>
     <summary>
         <h3 style="display:inline-block"> Arowana </h3>
     </summary>
@@ -137,7 +137,7 @@
     - TBD
 </details>
 
-<details>
+<details open>
     <summary>
         <h3 style="display:inline-block"> Arapaima </h3>
     </summary>
