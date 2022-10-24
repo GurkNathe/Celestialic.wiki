@@ -131,8 +131,9 @@
     - TBD
 
 <details>
-    ### <summary>Arapaima</summary>
-    <p>
+    <summary>
+        <h3 style="display:inline-block"> Arapaima </h3>
+    </summary>
     
     Passive mob: a fish mob that can be (TBD) colors.
 
@@ -148,5 +149,5 @@
     Drops:
 
     - TBD
-    </p>
+
 </details>
