@@ -50,5 +50,5 @@
         <img title="a title" alt="Alt text" src="https://github.com/GurkNathe/Celestialic/blob/master/src/main/resources/assets/celestialic/textures/item/bucket_of_koi.png">
     </summary>
 
-    - Function: picks up a koi
+    - Function: picks up/puts down a koi
 </details>
