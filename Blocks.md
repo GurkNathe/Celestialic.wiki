@@ -8,7 +8,7 @@
 
     - Aquisition Method: Generated with Celestial Pools (other method TBD)
     - Functions: similar to grass, but can't spread and applies regeneration to an entity standing on top of it.
-    - Other Information (TODO): Emits light and glows light lava.
+    - Other Information (TODO): Emits light and glows like lava.
 
 <details open>
     <summary>
