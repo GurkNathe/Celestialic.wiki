@@ -31,7 +31,7 @@
     </summary>
 
     - Function: food item dropped from koi.
-    - Statistics: 2 hunger points, 0.2 saturation
+    - Statistics: 2 hunger points, 0.2 saturation*
 </details>
 
 <details open>
