@@ -31,7 +31,7 @@
 
     Statistics:
 
-    - 10 HP
+    - 14 HP
     - 3 AD
 
     Spawn Location:
