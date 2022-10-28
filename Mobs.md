@@ -36,7 +36,7 @@
 
     Spawn Location:
 
-    - Structure : golden pool*
+    - Structure : Shimmering pool
     - Biome : Frozen Peaks
 
     Drops:
