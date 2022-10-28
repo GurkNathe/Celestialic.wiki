@@ -19,6 +19,7 @@
 <details open>
     <summary>
         <h3 style="display:inline-block"> Shimmering Armor </h3>
+        <img title="Shimmering Armor" alt="Shimmering Armor" src="https://github.com/GurkNathe/Celestialic/blob/master/src/main/resources/assets/celestialic/textures/item/shimmering_chestplate.png">
     </summary>
 
     - Function: Makes Piglins neutral towards the player.
