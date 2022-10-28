@@ -1,7 +1,7 @@
 <details open>
     <summary>
         <h3 style="display:inline-block"> Heavenly Scale </h3>
-        <img title="a title" alt="Alt text" src="https://github.com/GurkNathe/Celestialic/blob/master/src/main/resources/assets/celestialic/textures/item/heavenly_scale.png">
+        <img title="Heavenly Scale" alt="Heavenly Scale" src="https://github.com/GurkNathe/Celestialic/blob/master/src/main/resources/assets/celestialic/textures/item/heavenly_scale.png">
     </summary>
 
     - Function: TBD
@@ -10,7 +10,7 @@
 <details open>
     <summary>
         <h3 style="display:inline-block"> Shimmering Scale </h3>
-        <img title="a title" alt="Alt text" src="https://github.com/GurkNathe/Celestialic/blob/master/src/main/resources/assets/celestialic/textures/item/shimmering_scale.png">
+        <img title="Shimmering Scale" alt="Shimmering Scale" src="https://github.com/GurkNathe/Celestialic/blob/master/src/main/resources/assets/celestialic/textures/item/shimmering_scale.png">
     </summary>
 
     - Function: dropped from Aureate Koi used for crafting Shimmering Armor
@@ -29,7 +29,7 @@
 <details open>
     <summary>
         <h3 style="display:inline-block"> Raw Koi </h3>
-        <img title="a title" alt="Alt text" src="https://github.com/GurkNathe/Celestialic/blob/master/src/main/resources/assets/celestialic/textures/item/raw_koi.png">
+        <img title="Raw Koi" alt="Raw Koi" src="https://github.com/GurkNathe/Celestialic/blob/master/src/main/resources/assets/celestialic/textures/item/raw_koi.png">
     </summary>
 
     - Function: food item dropped from koi.
@@ -39,7 +39,7 @@
 <details open>
     <summary>
         <h3 style="display:inline-block"> Cooked Koi </h3>
-        <img title="a title" alt="Alt text" src="https://github.com/GurkNathe/Celestialic/blob/master/src/main/resources/assets/celestialic/textures/item/cooked_koi.png">
+        <img title="Cooked Koi" alt="Cooked Koi" src="https://github.com/GurkNathe/Celestialic/blob/master/src/main/resources/assets/celestialic/textures/item/cooked_koi.png">
     </summary>
 
     - Function: cooked food item obtained from raw koi.
@@ -49,7 +49,7 @@
 <details open>
     <summary>
         <h3 style="display:inline-block"> Bucket of Koi </h3>
-        <img title="a title" alt="Alt text" src="https://github.com/GurkNathe/Celestialic/blob/master/src/main/resources/assets/celestialic/textures/item/bucket_of_koi.png">
+        <img title="Bucket of Koi" alt="Bucket of Koi" src="https://github.com/GurkNathe/Celestialic/blob/master/src/main/resources/assets/celestialic/textures/item/bucket_of_koi.png">
     </summary>
 
     - Function: picks up/puts down a koi
