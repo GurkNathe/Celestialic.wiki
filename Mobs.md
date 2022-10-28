@@ -3,7 +3,9 @@
         <h3 style="display:inline-block"> Koi </h3>
     </summary>
 
-    Passive mob: a fish mob that can be red, yellow, white, or black, with markings of the same colors. There are currently 8 variants implemented, planning on adding more/finding a way to use templates and randomly generate them.
+    Passive mob: a fish mob that can be red, yellow, white, or black, with markings of the same colors. 
+                 There are currently 8 variants implemented, planning on adding more/finding a way to use 
+                 templates and randomly generate them.
 
     Statistics:
 
@@ -96,7 +98,8 @@
         <h3 style="display:inline-block"> Alizarin Koi* </h3>
     </summary>
 
-    Hostile mob: a massive red koi that flies, it is a boss mob that is summoned above a certain y-level and fires projectiles at the player as well as trying to bash the player.
+    Hostile mob: a massive red koi that flies, it is a boss mob that is summoned above a certain y-level 
+                 and fires projectiles at the player as well as trying to bash the player.
 
     Statistics*:
 
@@ -165,7 +168,9 @@
         <h3 style="display:inline-block"> Bucketbill </h3>
     </summary>
     
-    Passive mob: a pelican-like mob that tries to scoop fish into its mouth; picks fish up and either places it somewhere else (water or on land), eats the fish, or drops the fish on death (not the fish item, but the fish entity).
+    Passive mob: a pelican-like mob that tries to scoop fish into its mouth; picks fish up and either 
+                 places it somewhere else (water or on land), eats the fish, or drops the fish on death 
+                 (not the fish item, but the fish entity).
 
     Statistics: 
 
