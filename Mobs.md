@@ -159,3 +159,27 @@
 
     - TBD
 </details>
+
+<details open>
+    <summary>
+        <h3 style="display:inline-block"> Bucketbill </h3>
+    </summary>
+    
+    Passive mob: a pelican-like mob that tries to scoop fish into its mouth; picks fish up and either places it somewhere else (water or on land), eats the fish, or drops the fish on death (not the fish item, but the fish entity).
+
+    Statistics: 
+
+    - 12 HP
+
+    Spawn Location(s):
+
+    - Beaches
+    - Rivers*
+    - Oceans
+    - Swamps*
+
+    Drops:
+
+    - feathers
+    - TBD
+</details>
