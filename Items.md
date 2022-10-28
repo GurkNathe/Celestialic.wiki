@@ -10,6 +10,7 @@
 <details open>
     <summary>
         <h3 style="display:inline-block"> Shimmering Scale </h3>
+        <img title="a title" alt="Alt text" src="https://github.com/GurkNathe/Celestialic/blob/master/src/main/resources/assets/celestialic/textures/item/shimmering_scale.png">
     </summary>
 
     - Function: dropped from Aureate Koi used for crafting Shimmering Armor
