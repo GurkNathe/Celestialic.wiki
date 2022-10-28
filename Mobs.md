@@ -3,6 +3,8 @@
         <h3 style="display:inline-block"> Koi </h3>
     </summary>
 
+    Planned Release Version: v1.0.0.0
+
     Passive mob: a fish mob that can be red, yellow, white, or black, with markings of the same colors. 
                  There are currently 8 variants implemented, planning on adding more/finding a way to use 
                  templates and randomly generate them.
@@ -28,6 +30,8 @@
         <h3 style="display:inline-block"> Aureate Koi </h3>
     </summary>
 
+    Planned Release Version: v1.0.0.0
+
     Neutral mob: a golden koi with blue markings on its face.
 
     Statistics:
@@ -50,6 +54,8 @@
     <summary>
         <h3 style="display:inline-block"> Yin and Yang Koi </h3>
     </summary>
+
+    Planned Release Version: v1.0.0.0
 
     Passive/Neutral mob: the Yin and the Yang Koi resemble the symbol for yin and yang.
 
@@ -77,6 +83,8 @@
         <h3 style="display:inline-block"> Aero Koi </h3>
     </summary>
 
+    Planned Release Version: v1.0.0.0
+
     Hostile mob: a blue koi that flies, has light blue markings
 
     Statistics:
@@ -97,6 +105,8 @@
     <summary>
         <h3 style="display:inline-block"> Alizarin Koi* </h3>
     </summary>
+
+    Planned Release Version: v1.0.0.0
 
     Hostile mob: a massive red koi that flies, it is a boss mob that is summoned above a certain y-level 
                  and fires projectiles at the player as well as trying to bash the player.
@@ -125,6 +135,8 @@
         <h3 style="display:inline-block"> Arowana </h3>
     </summary>
 
+    Planned Release Version: v1.0.0.0
+
     Passive mob: a fish mob that can be (TBD) colors.
 
     Statistics: 
@@ -146,6 +158,8 @@
         <h3 style="display:inline-block"> Arapaima </h3>
     </summary>
     
+    Planned Release Version: v1.0.0.0
+
     Neutral mob: a fish mob that can be (TBD) colors.
 
     Statistics: 
@@ -168,6 +182,8 @@
         <h3 style="display:inline-block"> Bucketbill </h3>
     </summary>
     
+    Planned Release Version: v1.1.0.0
+
     Passive mob: a pelican-like mob that tries to scoop fish into its mouth; picks fish up and either 
                  places it somewhere else (water or on land), eats the fish, or drops the fish on death 
                  (not the fish item, but the fish entity).
