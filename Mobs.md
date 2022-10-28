@@ -13,12 +13,11 @@
 
     - River biomes
     - Lakes*
-    - Swamps
 
     Drops:
 
     - raw koi
-    - cooked koi
+    - cooked koi (killed while on fire)
     - heavenly scale* : 1:1000 chance of dropping
 </details>
 
@@ -41,6 +40,7 @@
 
     Drops:
 
+    - Raw Koi
     - Shimmering Scales : used to craft shimmering armor
 </details>
 
@@ -102,10 +102,10 @@
 
     - 250 HP
     - Attacks:
-    - Long Range:
-        - 4 AD
-    - Bash Attack:
-        - 10 AD
+        - Long Range:
+            - 4 AD
+        - Bash Attack:
+            - 10 AD
 
     Spawn Location:
 
