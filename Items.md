@@ -12,7 +12,7 @@
         <h3 style="display:inline-block"> Shimmering Scale </h3>
     </summary>
 
-    - Function: used for crafting Shimmering Armor
+    - Function: dropped from Aureate Koi used for crafting Shimmering Armor
 </details>
 
 <details open>
@@ -21,7 +21,8 @@
     </summary>
 
     - Function: Makes Piglins neutral towards the player.
-    - Statistics: Armor level stronger than gold but less than diamond.*
+    - Statistics: 16 Armor points; provides Luck effect*
+
 </details>
 
 <details open>
