@@ -4,6 +4,8 @@
         <img title="Heavenly Scale" alt="Heavenly Scale" src="https://github.com/GurkNathe/Celestialic/blob/master/src/main/resources/assets/celestialic/textures/item/heavenly_scale.png">
     </summary>
 
+    Planned Release Version: v1.0.0.0
+
     - Function: TBD
 </details>
 
@@ -13,6 +15,8 @@
         <img title="Shimmering Scale" alt="Shimmering Scale" src="https://github.com/GurkNathe/Celestialic/blob/master/src/main/resources/assets/celestialic/textures/item/shimmering_scale.png">
     </summary>
 
+    Planned Release Version: v1.0.0.0
+
     - Function: dropped from Aureate Koi used for crafting Shimmering Armor
 </details>
 
@@ -21,6 +25,8 @@
         <h3 style="display:inline-block"> Shimmering Armor </h3>
         <img title="Shimmering Armor" alt="Shimmering Armor" src="https://github.com/GurkNathe/Celestialic/blob/master/src/main/resources/assets/celestialic/textures/item/shimmering_chestplate.png">
     </summary>
+
+    Planned Release Version: v1.0.0.0
 
     - Function: Makes Piglins neutral towards the player.
     - Statistics: 16 Armor points; provides Luck effect*
@@ -33,6 +39,8 @@
         <img title="Raw Koi" alt="Raw Koi" src="https://github.com/GurkNathe/Celestialic/blob/master/src/main/resources/assets/celestialic/textures/item/raw_koi.png">
     </summary>
 
+    Planned Release Version: v1.0.0.0
+
     - Function: food item dropped from koi.
     - Statistics: 2 hunger points, 0.2 saturation*
 </details>
@@ -43,6 +51,8 @@
         <img title="Cooked Koi" alt="Cooked Koi" src="https://github.com/GurkNathe/Celestialic/blob/master/src/main/resources/assets/celestialic/textures/item/cooked_koi.png">
     </summary>
 
+    Planned Release Version: v1.0.0.0
+
     - Function: cooked food item obtained from raw koi.
     - Statistics: 6 hunger points, 7.8 saturation
 </details>
@@ -52,6 +62,8 @@
         <h3 style="display:inline-block"> Bucket of Koi </h3>
         <img title="Bucket of Koi" alt="Bucket of Koi" src="https://github.com/GurkNathe/Celestialic/blob/master/src/main/resources/assets/celestialic/textures/item/bucket_of_koi.png">
     </summary>
+
+    Planned Release Version: v1.0.0.0
 
     - Function: picks up/puts down a koi
 </details>
