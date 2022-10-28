@@ -9,9 +9,9 @@
 
 <details open>
     <summary>
-        <h3 style="display:inline-block"> Golden Pool* </h3>
+        <h3 style="display:inline-block"> Shimmering Pool </h3>
     </summary>
 
     - Spawn Conditions: Frozen Peaks biome
-    - Other Information: TBD
+    - Other Information: Spawns Aureate Koi in the water; other (TBD)
 </details>
