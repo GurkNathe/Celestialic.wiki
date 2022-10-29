@@ -75,7 +75,11 @@
 
     Drops:
 
-    - TBD
+    - Raw koi
+    - Yin Koi:
+        - Yin crystal
+    - Yang Koi:
+        - Yang crystal
 </details>
 
 <details open>
