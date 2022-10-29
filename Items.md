@@ -67,3 +67,23 @@
 
     - Function: picks up/puts down a koi
 </details>
+
+<details open>
+    <summary>
+        <h3 style="display:inline-block"> Yin Crystal </h3>
+    </summary>
+
+    Planned Release Version: v1.0.0.0
+
+    - Function: dropped from Yin Koi; TBD
+</details>
+
+<details open>
+    <summary>
+        <h3 style="display:inline-block"> Yang Crystal </h3>
+    </summary>
+
+    Planned Release Version: v1.0.0.0
+
+    - Function: dropped from Yang Koi; TBD
+</details>
