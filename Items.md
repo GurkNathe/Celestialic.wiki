@@ -71,6 +71,7 @@
 <details open>
     <summary>
         <h3 style="display:inline-block"> Yin Crystal </h3>
+        <img title="Yin Crystal" alt="Yin Crystal" src="https://github.com/GurkNathe/Celestialic/blob/master/src/main/resources/assets/celestialic/textures/item/yin_crystal.png">
     </summary>
 
     Planned Release Version: v1.0.0.0
@@ -81,6 +82,7 @@
 <details open>
     <summary>
         <h3 style="display:inline-block"> Yang Crystal </h3>
+        <img title="Yang Crystal" alt="Yang Crystal" src="https://github.com/GurkNathe/Celestialic/blob/master/src/main/resources/assets/celestialic/textures/item/yang_crystal.png">
     </summary>
 
     Planned Release Version: v1.0.0.0
